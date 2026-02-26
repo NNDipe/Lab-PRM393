@@ -2,15 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:lab5/models/Movie.dart';
 
 class MovieDetailScreen extends StatelessWidget {
-  final Movie movie; // Nhận đối tượng phim [cite: 54]
+  final Movie movie; // Nhận đối tượng phim
 
   const MovieDetailScreen({super.key, required this.movie});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(movie.title)), // Hiển thị tiêu đề phim [cite: 16, 75]
-      body: SingleChildScrollView( // Cho phép cuộn trang [cite: 55]
+      appBar: AppBar(title: Text(movie.title)), // Hiển thị tiêu đề phim
+      body: SingleChildScrollView( // Cho phép cuộn trang
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -61,7 +61,7 @@ class MovieDetailScreen extends StatelessWidget {
               ],
             ),
 
-            // 5. Trailer List [cite: 21, 80]
+            // 5. Trailer List
             const Padding(
               padding: EdgeInsets.all(16.0),
               child: Text("Trailers", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
